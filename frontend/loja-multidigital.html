@@ -41,7 +41,7 @@
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:78px}
     .card{position:relative;display:flex;flex-direction:column;min-height:218px;padding:22px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#11251a,#0b1710);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
     .card:before{content:"";position:absolute;width:150px;height:150px;right:-70px;top:-80px;border-radius:50%;background:#5df28a0b;filter:blur(4px)}
-    .card:hover{transform:translateY(-4px);border-color:#5df28a66;box-shadow:0 18px 45px #0005}
+    .card:hover{transform:translateY(-4px);border-color:#5df28a66;box-shadow:0 18px 45px #0005}\n    .card.app-soon{border-style:dashed;opacity:.88}.card.app-soon:hover{transform:none;box-shadow:none;border-color:var(--line)}.card.app-soon .open{color:#c9d8ce}
     .card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
     .icon{width:46px;height:46px;border-radius:14px;background:#5df28a14;border:1px solid #5df28a2b;display:grid;place-items:center;color:var(--green);font-size:22px}
     .tag{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:#a6f9ba;background:#5df28a12;border:1px solid #5df28a25;padding:5px 8px;border-radius:99px}
@@ -79,18 +79,18 @@
 
     <section class="wrap" id="projetos">
       <div class="section-head">
-        <div><h2>Explore nossos projetos</h2><p>Escolha uma plataforma e acesse diretamente.</p></div>
-        <span class="count">8 projetos</span>
+        <div><h2>Explore nossos projetos</h2><p>Projetos e ferramentas reunidos em uma única vitrine. Alguns estão em evolução.</p></div>
+        <span class="count">29 projetos</span>
       </div>
       <div class="grid">
         <a class="card" href="https://cine-vidios.netlify.app/" target="_blank" rel="noopener noreferrer">
           <div class="card-top"><span class="icon">🎬</span><span class="tag">Criação de vídeo</span></div>
           <h3>Cine Séries</h3><p>Estúdio criativo para roteiros, cenas, narrações e edição de vídeos.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
         </a>
-        <a class="card" href="https://fecemagic-ai.netlify.app/" target="_blank" rel="noopener noreferrer">
-          <div class="card-top"><span class="icon">✨</span><span class="tag">Inteligência artificial</span></div>
-          <h3>FaceMagic AI</h3><p>Plataforma de criação e transformação de imagens com IA.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
-        </a>
+        <div class="card app-soon">
+          <div class="card-top"><span class="icon">✨</span><span class="tag">Aplicativo iOS</span></div>
+          <h3>FaceMagic AI</h3><p>Projeto em desenvolvimento como aplicativo nativo para iPhone. O acesso será disponibilizado quando a versão estiver pronta.</p><div class="open"><span>Aplicativo em desenvolvimento</span><span>◷</span></div>
+        </div>
         <a class="card" href="https://marketdigitalia.netlify.app/" target="_blank" rel="noopener noreferrer">
           <div class="card-top"><span class="icon">📈</span><span class="tag">Negócios</span></div>
           <h3>MarketIA</h3><p>Central de crescimento digital para negócios e presença online.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
@@ -114,6 +114,90 @@
         <a class="card" href="https://jarvis-br.netlify.app/" target="_blank" rel="noopener noreferrer">
           <div class="card-top"><span class="icon">🤖</span><span class="tag">Assistente IA</span></div>
           <h3>Jarvis BR</h3><p>Assistente digital para reunir recursos e automações inteligentes.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://monitor-aviator.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">📊</span><span class="tag">Projeto digital</span></div>
+          <h3>Monitor Aviator</h3><p>Ferramenta de monitoramento e consulta relacionada ao Aviator.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://segurity-lab.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🛡️</span><span class="tag">Projeto digital</span></div>
+          <h3>Segurity Lab</h3><p>Projeto de estudos e ferramentas na área de segurança digital.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://missao-brasil.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🇧🇷</span><span class="tag">Projeto digital</span></div>
+          <h3>Missão Brasil</h3><p>Projeto digital com conteúdo e recursos ligados ao Brasil.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://tactical-fpsmake.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🎯</span><span class="tag">Projeto digital</span></div>
+          <h3>Tactical FPSMake</h3><p>Projeto de jogo de ação em primeira pessoa.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://gta6-makefun-bounty2.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🎮</span><span class="tag">Projeto digital</span></div>
+          <h3>GTA 6 Makefun Bounty</h3><p>Projeto de jogo e experiências inspiradas em mundo aberto.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://gta-tuch.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🚘</span><span class="tag">Projeto digital</span></div>
+          <h3>GTA Tuch</h3><p>Projeto de jogo/experiência digital.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://enriquecer-ai.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🧠</span><span class="tag">Projeto digital</span></div>
+          <h3>Enriquecer AI</h3><p>Ferramenta de inteligência artificial para enriquecimento de informações.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://tolkn-radar.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">📡</span><span class="tag">Projeto digital</span></div>
+          <h3>Token Radar</h3><p>Projeto de radar e acompanhamento de tokens.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://delivery-day.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🛵</span><span class="tag">Projeto digital</span></div>
+          <h3>Delivery Day</h3><p>Plataforma relacionada a entregas e delivery.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://rollios.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🎲</span><span class="tag">Projeto digital</span></div>
+          <h3>Rollios</h3><p>Projeto de entretenimento e jogos.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://campe-game.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🏆</span><span class="tag">Projeto digital</span></div>
+          <h3>Campe Game</h3><p>Projeto de jogos e competição.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://batalha-naval1.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🚢</span><span class="tag">Projeto digital</span></div>
+          <h3>Batalha Naval</h3><p>Jogo digital de batalha naval.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://rota-bots.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🤖</span><span class="tag">Projeto digital</span></div>
+          <h3>Rota Bots</h3><p>Projeto de bots e automações.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://boleto-facil1.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🧾</span><span class="tag">Projeto digital</span></div>
+          <h3>Boleto Fácil</h3><p>Ferramenta digital relacionada a boletos.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://brasvegas.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🎰</span><span class="tag">Projeto digital</span></div>
+          <h3>Brasvegas</h3><p>Projeto de entretenimento digital.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://atom-embaixador-brasil.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🌎</span><span class="tag">Projeto digital</span></div>
+          <h3>Atom Embaixador Brasil</h3><p>Projeto digital de representação e conteúdo brasileiro.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://cryptoresgate.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">₿</span><span class="tag">Projeto digital</span></div>
+          <h3>CryptoResgate</h3><p>Projeto relacionado a criptoativos.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://galerilojcom.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🛍️</span><span class="tag">Projeto digital</span></div>
+          <h3>Galeriloj</h3><p>Loja/galeria digital.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://jarviss-ia.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🤖</span><span class="tag">Projeto digital</span></div>
+          <h3>Jarviss IA</h3><p>Projeto de assistente com inteligência artificial.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://veraneiocapoeirabr.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">🥋</span><span class="tag">Projeto digital</span></div>
+          <h3>Veraneio Capoeira BR</h3><p>Projeto de conteúdo e cultura da capoeira.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
+        </a>
+        <a class="card" href="https://monetizeaqui-ia.netlify.app/" target="_blank" rel="noopener noreferrer">
+          <div class="card-top"><span class="icon">💡</span><span class="tag">Projeto digital</span></div>
+          <h3>MonetizeAqui IA</h3><p>Projeto de ferramentas e monetização com inteligência artificial.</p><div class="open"><span>Acessar projeto</span><span>→</span></div>
         </a>
       </div>
     </section>
